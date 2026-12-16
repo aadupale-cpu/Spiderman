@@ -2,16 +2,54 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spiderman</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Spiderman Web-Slinger</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="app">
-    <h1>Spiderman</h1>
-    <p id="status">Ready to build in m4n Agent Valley.</p>
-    <button id="actionBtn">Test Action</button>
-  </main>
+  <canvas id="game-canvas"></canvas>
+  
+  <div id="hud" class="hud">
+    <div class="hud-item">
+      <span class="hud-label">SCORE</span>
+      <span id="score" class="hud-value">0</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">WEBS</span>
+      <span id="webCount" class="hud-value">∞</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">BEST</span>
+      <span id="bestScore" class="hud-value">0</span>
+    </div>
+  </div>
+
+  <div id="startScreen" class="screen overlay">
+    <div class="screen-content">
+      <h1 class="game-title">SPIDERMAN</h1>
+      <p class="game-subtitle">WEB-SLINGER</p>
+      <button id="startBtn" class="btn primary">START SWINGING</button>
+      <div class="controls-hint">
+        <p><kbd>Click / Tap</kbd> - Shoot web</p>
+        <p><kbd>Space</kbd> - Shoot web</p>
+        <p><kbd>Release</kbd> - Let go</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="gameOverScreen" class="screen overlay hidden">
+    <div class="screen-content">
+      <h2 class="game-over-title">GAME OVER</h2>
+      <p class="final-score">Distance: <span id="finalScore">0</span>m</p>
+      <p class="best-score">Best: <span id="displayBest">0</span>m</p>
+      <button id="restartBtn" class="btn primary">SWING AGAIN</button>
+    </div>
+  </div>
+
+  <div id="touchControls" class="touch-controls hidden">
+    <button id="touchShoot" class="touch-btn" aria-label="Shoot web"></button>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>

@@ -1,3 +1,5 @@
 root:
-  coding-style:
-    description: Keep edits focused, minimal, and verified before finishing.
+  html-css:
+    description: "Static Web Standards"
+  vanilla-js:
+    description: "Vanilla JavaScript Standards"
